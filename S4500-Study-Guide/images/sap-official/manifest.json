@@ -1,0 +1,632 @@
+[
+  {
+    "unit": 1,
+    "index": 1,
+    "title": "Identifying the SAP Fiori User Experience20 min",
+    "slug": "identifying-the-sap-fiori-user-experience",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/identifying-the-sap-fiori-user-experience",
+    "captures": [
+      {
+        "file": "u01-01-identifying-the-sap-fiori-user-e-fig1.png",
+        "alt": "The image highlights various SAP user interfaces and technologies like Fiori launchpad, WebIDE, and GUI types, alongside deployment options such as on-premise, cloud, and hybrid solutions.",
+        "w": 1600,
+        "h": 726,
+        "src": "https://learning.sap.com/service/media/topic/cb969632-be1d-46be-941e-5515459be84a/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U1_L1_001.png"
+      },
+      {
+        "file": "u01-01-identifying-the-sap-fiori-user-e-fig2.png",
+        "alt": "To add an app, choose Save as Tile, enter a title, subtitle, and description, and select a group. Choose OK. The new tile is added to your chosen group.",
+        "w": 1600,
+        "h": 828,
+        "src": "https://learning.sap.com/service/media/topic/cb969632-be1d-46be-941e-5515459be84a/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U1_L1_008.png"
+      },
+      {
+        "file": "u01-01-identifying-the-sap-fiori-user-e-fig3.png",
+        "alt": "To open the user assistance menu, choose the question mark icon or press F1.",
+        "w": 1600,
+        "h": 768,
+        "src": "https://learning.sap.com/service/media/topic/cb969632-be1d-46be-941e-5515459be84a/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U1_L1_009.png"
+      }
+    ]
+  },
+  {
+    "unit": 1,
+    "index": 2,
+    "title": "Working with the SAP GUI20 min",
+    "slug": "working-with-the-sap-gui-3",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/working-with-the-sap-gui-3",
+    "captures": [
+      {
+        "file": "u01-02-working-with-the-sap-gui-3-fig1.png",
+        "alt": "Screenshot of SAP Logon. Details are provided in the text.",
+        "w": 1600,
+        "h": 561,
+        "src": "https://learning.sap.com/service/media/topic/f2344161-b6d7-4fa4-869b-70e39e17050e/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U1_L2_001.png"
+      }
+    ]
+  },
+  {
+    "unit": 2,
+    "index": 3,
+    "title": "Delineating Procurement Processes40 min",
+    "slug": "delineating-procurement-processes",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/delineating-procurement-processes",
+    "captures": []
+  },
+  {
+    "unit": 2,
+    "index": 4,
+    "title": "Identifying the Organizational Units in Procurement20 min",
+    "slug": "identifying-the-organizational-units-in-procurement",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/identifying-the-organizational-units-in-procurement",
+    "captures": [
+      {
+        "file": "u02-04-identifying-the-organizational-u-fig1.png",
+        "alt": "Diagram showing the organizational levels in the procurement process. The process is explained in the following text.",
+        "w": 1600,
+        "h": 656,
+        "src": "https://learning.sap.com/service/media/topic/e951ecbc-a762-41cf-9a48-f79b5fcab669/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U2_L2_001.png"
+      },
+      {
+        "file": "u02-04-identifying-the-organizational-u-fig2.png",
+        "alt": "Diagram outlining assignment options for purchasing organizations. Details are provided in the following text.",
+        "w": 1600,
+        "h": 770,
+        "src": "https://learning.sap.com/service/media/topic/e55f1b15-5c6c-475d-a38c-a588fbee0eda/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U2_L2_006.png"
+      },
+      {
+        "file": "u02-04-identifying-the-organizational-u-fig3.png",
+        "alt": "The purchasing group is responsible for: Selection of material requirements, Maintenance of purchasing data in material master record, Evaluations by purchasing group, and Contact for business partners.",
+        "w": 1600,
+        "h": 540,
+        "src": "https://learning.sap.com/service/media/topic/e55f1b15-5c6c-475d-a38c-a588fbee0eda/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U2_L2_007.png"
+      }
+    ]
+  },
+  {
+    "unit": 3,
+    "index": 5,
+    "title": "Creating a Purchase Order50 min",
+    "slug": "creating-a-purchase-order",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/creating-a-purchase-order",
+    "captures": [
+      {
+        "file": "u03-05-creating-a-purchase-order-fig1.png",
+        "alt": "Diagram outlining the steps of a purchase order, from purchasing to suppliers or other plants.",
+        "w": 1600,
+        "h": 742,
+        "src": "https://learning.sap.com/service/media/topic/b009038c-0ca1-4403-8cac-03da39316776/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U3_L1_002.png"
+      },
+      {
+        "file": "u03-05-creating-a-purchase-order-fig2.png",
+        "alt": "Purchasing documents can be issued by printer, e-mail, or XML.",
+        "w": 1600,
+        "h": 570,
+        "src": "https://learning.sap.com/service/media/topic/e5bc8c1a-27d7-4691-8d60-9b99ff5cebbe/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U3_L1_004.png"
+      }
+    ]
+  },
+  {
+    "unit": 3,
+    "index": 6,
+    "title": "Posting a Goods Receipt40 min",
+    "slug": "posting-a-goods-receipt",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/posting-a-goods-receipt",
+    "captures": [
+      {
+        "file": "u03-06-posting-a-goods-receipt-fig1.png",
+        "alt": "Goods Receipt is the second step in the basic procurement process.",
+        "w": 1600,
+        "h": 639,
+        "src": "https://learning.sap.com/service/media/topic/d8c75568-9ecc-4d53-92d8-fa1f82d93975/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U3_L2_001.png"
+      },
+      {
+        "file": "u03-06-posting-a-goods-receipt-fig2.png",
+        "alt": "Diagram outlining the steps of goods receipt for purchase order.",
+        "w": 1600,
+        "h": 674,
+        "src": "https://learning.sap.com/service/media/topic/d8c75568-9ecc-4d53-92d8-fa1f82d93975/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U3_L2_002.png"
+      },
+      {
+        "file": "u03-06-posting-a-goods-receipt-fig3.png",
+        "alt": "Movement types include goods receipt into warehouse/stores and return delivery to supplier.",
+        "w": 1600,
+        "h": 610,
+        "src": "https://learning.sap.com/service/media/topic/aca7d99e-9745-4166-86e8-d2c2ef9b70f9/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U3_L2_003.png"
+      }
+    ]
+  },
+  {
+    "unit": 3,
+    "index": 7,
+    "title": "Entering an Invoice30 min",
+    "slug": "entering-an-invoice",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/entering-an-invoice",
+    "captures": [
+      {
+        "file": "u03-07-entering-an-invoice-fig1.png",
+        "alt": "Invoice receipt is the third step in the basic procurement process.",
+        "w": 1600,
+        "h": 639,
+        "src": "https://learning.sap.com/service/media/topic/f8d0813d-7c2a-4353-b75b-7cf72a3b46f1/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U3_L3_001.png"
+      },
+      {
+        "file": "u03-07-entering-an-invoice-fig2.png",
+        "alt": "Diagram outlining the invoice verification process.",
+        "w": 1600,
+        "h": 806,
+        "src": "https://learning.sap.com/service/media/topic/f8d0813d-7c2a-4353-b75b-7cf72a3b46f1/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U3_L3_002.png"
+      },
+      {
+        "file": "u03-07-entering-an-invoice-fig3.png",
+        "alt": "Overview of the information in a supplier invoice. For example, you can see supplier, invoice number, document date, tax amount, invoice amount, purchase order, invoice items and terms of payment.",
+        "w": 1600,
+        "h": 881,
+        "src": "https://learning.sap.com/service/media/topic/f8d0813d-7c2a-4353-b75b-7cf72a3b46f1/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U3_L3_003.png"
+      }
+    ]
+  },
+  {
+    "unit": 4,
+    "index": 8,
+    "title": "Maintaining Business Partner Master Data1 hr 5 min",
+    "slug": "maintaining-business-partner-master-data",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/maintaining-business-partner-master-data",
+    "captures": [
+      {
+        "file": "u04-08-maintaining-business-partner-mas-fig1.png",
+        "alt": "Diagram showing master data in the procurement process. An explanation is given in the following paragraph.",
+        "w": 1600,
+        "h": 714,
+        "src": "https://learning.sap.com/service/media/topic/de766fa0-db99-4aab-98db-413103928a23/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L1_001.png"
+      },
+      {
+        "file": "u04-08-maintaining-business-partner-mas-fig2.png",
+        "alt": "Diagram outlining the creation of a reconcillation account. Details are provided in the following text.",
+        "w": 1600,
+        "h": 795,
+        "src": "https://learning.sap.com/service/media/topic/aa866529-7e7d-4a49-8bd4-30f25f08308c/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L1_004.png"
+      },
+      {
+        "file": "u04-08-maintaining-business-partner-mas-fig3.png",
+        "alt": "If a supplier master record is available, a normal supplier master record is used. Otherwise, a one-time supplier master record.",
+        "w": 1600,
+        "h": 844,
+        "src": "https://learning.sap.com/service/media/topic/d408ba9e-1476-4b00-a9e0-4cd21395c9cf/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L1_006.png"
+      }
+    ]
+  },
+  {
+    "unit": 4,
+    "index": 9,
+    "title": "Maintaining Material Master Data1 hr 10 min",
+    "slug": "maintaining-material-master-data",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/maintaining-material-master-data",
+    "captures": [
+      {
+        "file": "u04-09-maintaining-material-master-data-fig1.png",
+        "alt": "Diagram showing the areas that can use the material master records.",
+        "w": 1600,
+        "h": 839,
+        "src": "https://learning.sap.com/service/media/topic/a8bb1e1b-ee08-4024-964b-eb0723f0aa72/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L2_001.png"
+      },
+      {
+        "file": "u04-09-maintaining-material-master-data-fig2.png",
+        "alt": "Graphic showing the sequence of screens. Details are provided in the next paragraphs.",
+        "w": 1600,
+        "h": 833,
+        "src": "https://learning.sap.com/service/media/topic/a8bb1e1b-ee08-4024-964b-eb0723f0aa72/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L2_004.png"
+      },
+      {
+        "file": "u04-09-maintaining-material-master-data-fig3.png",
+        "alt": "Diagram representing the process of extending a material master record. The process is explained in the following text.",
+        "w": 1600,
+        "h": 776,
+        "src": "https://learning.sap.com/service/media/topic/f32d8dfa-4d15-4c74-8704-b2145b8ef144/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L2_007.png"
+      },
+      {
+        "file": "u04-09-maintaining-material-master-data-fig4.png",
+        "alt": "Diagram representing valuation classes in automatic account determination. The process is explained in the following text.",
+        "w": 1600,
+        "h": 752,
+        "src": "https://learning.sap.com/service/media/topic/ca3e2f3b-db4d-4980-b648-12dcb1e0fe5c/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L2_010.png"
+      }
+    ]
+  },
+  {
+    "unit": 4,
+    "index": 10,
+    "title": "Maintaining Purchasing Info Record1 hr",
+    "slug": "maintaining-purchasing-info-record",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/maintaining-purchasing-info-record",
+    "captures": [
+      {
+        "file": "u04-10-maintaining-purchasing-info-reco-fig1.png",
+        "alt": "Organization levels: General data, including vendor data, original data, PO unit, text and administration data. Purchasing organization data, including control, prices and conditions, statistics, and text. Purchasing organization/plant data, including control, prices and conditions, statistics, and texts.",
+        "w": 1600,
+        "h": 739,
+        "src": "https://learning.sap.com/service/media/topic/a481e8b0-318e-4880-80a9-b1341b6a174c/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L3_002.png"
+      },
+      {
+        "file": "u04-10-maintaining-purchasing-info-reco-fig2.png",
+        "alt": "Graphic showing sample time-independent conditions and time-dependent conditions. The conditions are explained in the following text.",
+        "w": 1600,
+        "h": 840,
+        "src": "https://learning.sap.com/service/media/topic/d9eb1ec9-cdce-477f-89df-4e48c229c423/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L3_006.png"
+      },
+      {
+        "file": "u04-10-maintaining-purchasing-info-reco-fig3.png",
+        "alt": "Table representing calculation schema.",
+        "w": 1600,
+        "h": 708,
+        "src": "https://learning.sap.com/service/media/topic/d9eb1ec9-cdce-477f-89df-4e48c229c423/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L3_007.png"
+      }
+    ]
+  },
+  {
+    "unit": 4,
+    "index": 11,
+    "title": "Analyzing Material Valuation50 min",
+    "slug": "analyzing-material-valuation",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/analyzing-material-valuation",
+    "captures": [
+      {
+        "file": "u04-11-analyzing-material-valuation-fig1.png",
+        "alt": "Diagram representing documents for goods movement. Details are provided in the following text.",
+        "w": 1600,
+        "h": 694,
+        "src": "https://learning.sap.com/service/media/topic/a530e35d-006b-4791-a5f1-01f4f019f534/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L4_001.png"
+      },
+      {
+        "file": "u04-11-analyzing-material-valuation-fig2.png",
+        "alt": "Sample material document and accounting document. Material and accounting documents for a goods movement are created simultaneously.",
+        "w": 1600,
+        "h": 820,
+        "src": "https://learning.sap.com/service/media/topic/a530e35d-006b-4791-a5f1-01f4f019f534/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L4_002.png"
+      },
+      {
+        "file": "u04-11-analyzing-material-valuation-fig3.png",
+        "alt": "A sample invoice document and sample accounting document are shown. Material and accounting documents for an invoice posting are created simultaneously.",
+        "w": 1600,
+        "h": 821,
+        "src": "https://learning.sap.com/service/media/topic/a530e35d-006b-4791-a5f1-01f4f019f534/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L4_004.png"
+      },
+      {
+        "file": "u04-11-analyzing-material-valuation-fig4.png",
+        "alt": "Material master record: Valuation data table. 100 pieces are in stock. The total value is 200.",
+        "w": 1600,
+        "h": 785,
+        "src": "https://learning.sap.com/service/media/topic/c72f45ab-0882-4090-bd6a-563eefe409d9/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L4_005.png"
+      },
+      {
+        "file": "u04-11-analyzing-material-valuation-fig5.png",
+        "alt": "A second transaction added to the valuation data: GR for purchase order of 100 pieces at 2.40.",
+        "w": 1600,
+        "h": 785,
+        "src": "https://learning.sap.com/service/media/topic/c72f45ab-0882-4090-bd6a-563eefe409d9/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L4_006.png"
+      },
+      {
+        "file": "u04-11-analyzing-material-valuation-fig6.png",
+        "alt": "An example of opening balance in material valuation, showing stock quantity, total value, and unit price, with related entries in financial accounts for stock, clearing, and vendor.",
+        "w": 1600,
+        "h": 577,
+        "src": "https://learning.sap.com/service/media/topic/cb17c62d-d7b1-4e1e-a35b-6311d1f05abd/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L4_008.png"
+      },
+      {
+        "file": "u04-11-analyzing-material-valuation-fig7.png",
+        "alt": "An update to valuation data showing a goods receipt (GR) for a purchase order, affecting stock and account movements, with adjustments in the stock and GR/IR clearing accounts.",
+        "w": 1600,
+        "h": 577,
+        "src": "https://learning.sap.com/service/media/topic/cb17c62d-d7b1-4e1e-a35b-6311d1f05abd/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U4_L4_009.png"
+      }
+    ]
+  },
+  {
+    "unit": 5,
+    "index": 12,
+    "title": "Comparing Procurement Processes for Stock and Consumption20 min",
+    "slug": "comparing-procurement-processes-for-stock-and-consumption",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/comparing-procurement-processes-for-stock-and-consumption",
+    "captures": [
+      {
+        "file": "u05-12-comparing-procurement-processes--fig1.png",
+        "alt": "Diagram showing how account assignments from different cost centers are added to one item.",
+        "w": 1600,
+        "h": 834,
+        "src": "https://learning.sap.com/service/media/topic/e8f9e7f4-cc3d-44e0-8aaa-7efd052f23b1/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U5_L1_004.png"
+      }
+    ]
+  },
+  {
+    "unit": 5,
+    "index": 13,
+    "title": "Creating a Purchase Requisition30 min",
+    "slug": "creating-a-purchase-requisition",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/creating-a-purchase-requisition",
+    "captures": [
+      {
+        "file": "u05-13-creating-a-purchase-requisition-fig1.png",
+        "alt": "Manual or automatic purchase requisitions can be converted to RFQs, purchase orders, or outline agreements.",
+        "w": 1600,
+        "h": 780,
+        "src": "https://learning.sap.com/service/media/topic/c29a5c64-b2c2-4382-80ac-ee3aa4f60942/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U5_L2_001.png"
+      },
+      {
+        "file": "u05-13-creating-a-purchase-requisition-fig2.png",
+        "alt": "A sample purchase requisition list is shown. A purchaser order is created with reference to the purchase requisition.",
+        "w": 1600,
+        "h": 837,
+        "src": "https://learning.sap.com/service/media/topic/c29a5c64-b2c2-4382-80ac-ee3aa4f60942/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U5_L2_003.png"
+      }
+    ]
+  },
+  {
+    "unit": 5,
+    "index": 14,
+    "title": "Creating a Purchase Order with Reference to a Purchase Requisition40 min",
+    "slug": "creating-a-purchase-order-with-reference-to-a-purchase-requisition",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/creating-a-purchase-order-with-reference-to-a-purchase-requisition",
+    "captures": [
+      {
+        "file": "u05-14-creating-a-purchase-order-with-r-fig1.png",
+        "alt": "Graphic showing the goal of converting purchase requisitions to purchase orders.",
+        "w": 1600,
+        "h": 670,
+        "src": "https://learning.sap.com/service/media/topic/c9c841b8-e91b-4e3a-a5ed-251515f3c63f/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U5_L3_001.png"
+      }
+    ]
+  },
+  {
+    "unit": 5,
+    "index": 15,
+    "title": "Entering Valuated and Non-Valuated Goods Receipts50 min",
+    "slug": "entering-valuated-and-non-valuated-goods-receipts",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/entering-valuated-and-non-valuated-goods-receipts",
+    "captures": []
+  },
+  {
+    "unit": 6,
+    "index": 16,
+    "title": "Performing a Self-Service Process35 min",
+    "slug": "performing-a-self-service-process",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/performing-a-self-service-process",
+    "captures": [
+      {
+        "file": "u06-16-performing-a-self-service-proces-fig1.png",
+        "alt": "The two buttons Create Item and Create Limit Item and the screen area My Catalogs are highlighted on the My Purchase Requisitions screen. The Status column is highlighted in the My Recent Purchase Requisitions list.",
+        "w": 1600,
+        "h": 881,
+        "src": "https://learning.sap.com/service/media/topic/d66507ce-255e-416f-a08c-4ee700b9a600/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U6_L1_002.png"
+      }
+    ]
+  },
+  {
+    "unit": 6,
+    "index": 17,
+    "title": "Confirming a Goods Receipt30 min",
+    "slug": "confirming-a-goods-receipt",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/confirming-a-goods-receipt",
+    "captures": []
+  },
+  {
+    "unit": 7,
+    "index": 18,
+    "title": "Maintaining a Purchasing Contract20 min",
+    "slug": "maintaining-a-purchasing-contract",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/maintaining-a-purchasing-contract",
+    "captures": [
+      {
+        "file": "u07-18-maintaining-a-purchasing-contrac-fig1.png",
+        "alt": "A contract is created from multiple inputs like outline agreement requisitions, quotations, or standalone. Purchase orders then reference the contract to create release orders.",
+        "w": 1600,
+        "h": 797,
+        "src": "https://learning.sap.com/service/media/topic/e7a2969d-6982-416b-8e9f-766f3adf89db/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U7_L1_003.png"
+      }
+    ]
+  },
+  {
+    "unit": 7,
+    "index": 19,
+    "title": "Creating a Purchase Requisition with Source Determination50 min",
+    "slug": "creating-a-purchase-requisition-with-source-determination",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/creating-a-purchase-requisition-with-source-determination",
+    "captures": [
+      {
+        "file": "u07-19-creating-a-purchase-requisition--fig1.png",
+        "alt": "Screenshot 1: The document overview is on and the Item detail area is expanded. Screenshot 2: The document overview is off and the Item detail area is collapsed.",
+        "w": 1600,
+        "h": 875,
+        "src": "https://learning.sap.com/service/media/topic/a94fbed9-229a-4ca8-99e7-3c7884c1cfce/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U7_L2_004.png"
+      },
+      {
+        "file": "u07-19-creating-a-purchase-requisition--fig2.png",
+        "alt": "Screenshot showing a purchase requisition and an account assignment. Details are provided in the following text.",
+        "w": 1600,
+        "h": 879,
+        "src": "https://learning.sap.com/service/media/topic/a94fbed9-229a-4ca8-99e7-3c7884c1cfce/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U7_L2_005.png"
+      },
+      {
+        "file": "u07-19-creating-a-purchase-requisition--fig3.png",
+        "alt": "To save a purchase requisition as a template, choose Save As Template. You can also load a template by choosing Load From Template.",
+        "w": 1600,
+        "h": 799,
+        "src": "https://learning.sap.com/service/media/topic/cdee102b-f234-4575-ab4d-5f702c17fed4/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U7_L2_007.png"
+      }
+    ]
+  },
+  {
+    "unit": 7,
+    "index": 20,
+    "title": "Using Advanced Transaction for Purchase Order Creation50 min",
+    "slug": "using-advanced-transaction-for-purchase-order-creation",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/using-advanced-transaction-for-purchase-order-creation",
+    "captures": [
+      {
+        "file": "u07-20-using-advanced-transaction-for-p-fig1.png",
+        "alt": "To create a purchase order with reference, select a document or doc. item and choose Adopt. Alternatively, select a document or doc. item and drag it to the shopping cart.",
+        "w": 1600,
+        "h": 830,
+        "src": "https://learning.sap.com/service/media/topic/a3914fe0-6846-45d0-8ee7-936316f8e2ff/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U7_L3_002.png"
+      },
+      {
+        "file": "u07-20-using-advanced-transaction-for-p-fig2.png",
+        "alt": "Screenshot of the Document Overview screen. Details are provided in the following text.",
+        "w": 1600,
+        "h": 798,
+        "src": "https://learning.sap.com/service/media/topic/a3914fe0-6846-45d0-8ee7-936316f8e2ff/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U7_L3_003.png"
+      }
+    ]
+  },
+  {
+    "unit": 7,
+    "index": 21,
+    "title": "Using the Advanced Transaction for Goods Receipt30 min",
+    "slug": "using-the-advanced-transaction-for-goods-receipt",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/using-the-advanced-transaction-for-goods-receipt",
+    "captures": [
+      {
+        "file": "u07-21-using-the-advanced-transaction-f-fig1.png",
+        "alt": "Screenshot of the MIGO single-screen transaction. The following controls are highlighted: Restart, Execute, Movement type, Find document.",
+        "w": 1600,
+        "h": 847,
+        "src": "https://learning.sap.com/service/media/topic/f838d5b2-5937-4b7e-899e-ecb944076aa2/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U7_L4_001.png"
+      },
+      {
+        "file": "u07-21-using-the-advanced-transaction-f-fig2.png",
+        "alt": "Diagram of a stock overview analysis for transaction MMBE. Details are provided in the following text.",
+        "w": 1600,
+        "h": 804,
+        "src": "https://learning.sap.com/service/media/topic/acfaaa4e-5e70-4727-a90e-fc49cb074cc1/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U7_L4_004.png"
+      }
+    ]
+  },
+  {
+    "unit": 7,
+    "index": 22,
+    "title": "Using the Advanced Transaction for Invoice Verification20 min",
+    "slug": "using-the-advanced-transaction-for-invoice-verification",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/using-the-advanced-transaction-for-invoice-verification",
+    "captures": [
+      {
+        "file": "u07-22-using-the-advanced-transaction-f-fig1.png",
+        "alt": "Screenshot highlighting the steps required to enter an invoice against the purchase order. The procedure is explained in the following text.",
+        "w": 1600,
+        "h": 887,
+        "src": "https://learning.sap.com/service/media/topic/a3c3f061-ebd8-46ea-8520-8230d8ae1376/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U7_L5_002.png"
+      }
+    ]
+  },
+  {
+    "unit": 8,
+    "index": 23,
+    "title": "Running Materials Requirements Planning1 hr 20 min",
+    "slug": "running-materials-requirements-planning",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/running-materials-requirements-planning",
+    "captures": [
+      {
+        "file": "u08-23-running-materials-requirements-p-fig1.png",
+        "alt": "Diagram representing the MRP overall procedure. The procedure is explained in the text.",
+        "w": 1600,
+        "h": 801,
+        "src": "https://learning.sap.com/service/media/topic/d90c55d6-b57d-4788-8677-70345e169978/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U8_L1_001.png"
+      },
+      {
+        "file": "u08-23-running-materials-requirements-p-fig2.png",
+        "alt": "Bar charts showing: Lot-for-lot order quantity, fixed lot size, and replenishment up to maximum stock level. Further details are provided in the following text.",
+        "w": 1600,
+        "h": 837,
+        "src": "https://learning.sap.com/service/media/topic/d42a08d7-45f5-46dc-b975-f28156269a72/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U8_L1_007.png"
+      },
+      {
+        "file": "u08-23-running-materials-requirements-p-fig3.png",
+        "alt": "Diagram showing MRP Data in the material master record. Data is listed under the MRP, Forecast, and Purchasing. MRP data: MRP type, Planned delivery time/in-house production time, Lot-size indicator, MRP controller, Scheduling margin key. Forecast data: Consumption data, Forecast data. Purchasing data: Purchasing group. Goods receipt processing time.",
+        "w": 1600,
+        "h": 815,
+        "src": "https://learning.sap.com/service/media/topic/ff7b1a79-36a1-42c8-81bc-0c98edddd001/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U8_L1_009.png"
+      },
+      {
+        "file": "u08-23-running-materials-requirements-p-fig4.png",
+        "alt": "Change material screen showing the Create MRP Area. The MRP 1 tab is selected.",
+        "w": 1600,
+        "h": 1182,
+        "src": "https://learning.sap.com/service/media/topic/ff7b1a79-36a1-42c8-81bc-0c98edddd001/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U8_L1_011.png"
+      },
+      {
+        "file": "u08-23-running-materials-requirements-p-fig5.png",
+        "alt": "Diagram representing the follow of source determination. Details are provided in the following text.",
+        "w": 1600,
+        "h": 854,
+        "src": "https://learning.sap.com/service/media/topic/b2f4d9ca-38e4-49d8-bcb0-aaa24be668ec/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U8_L1_012.png"
+      }
+    ]
+  },
+  {
+    "unit": 8,
+    "index": 24,
+    "title": "Generating Purchase Orders Automatically20 min",
+    "slug": "generating-purchase-orders-automatically",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/generating-purchase-orders-automatically",
+    "captures": []
+  },
+  {
+    "unit": 8,
+    "index": 25,
+    "title": "Creating Invoices Automatically Using Evaluated Receipt Settlement20 min",
+    "slug": "creating-invoices-automatically-using-evaluated-receipt-settlement",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/creating-invoices-automatically-using-evaluated-receipt-settlement",
+    "captures": [
+      {
+        "file": "u08-25-creating-invoices-automatically--fig1.png",
+        "alt": "Diagram outlining the evaluated receipt settlement. The process is described in the following text.",
+        "w": 1600,
+        "h": 740,
+        "src": "https://learning.sap.com/service/media/topic/ece940a6-db8a-4718-81b4-db3bf5a2c4ef/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U8_L3_001.png"
+      },
+      {
+        "file": "u08-25-creating-invoices-automatically--fig2.png",
+        "alt": "Material documents are processed based on criteria like company code, plant, and vendor, leading to invoices categorized by vendor, delivery, purchase order, or item level.",
+        "w": 1600,
+        "h": 796,
+        "src": "https://learning.sap.com/service/media/topic/ece940a6-db8a-4718-81b4-db3bf5a2c4ef/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U8_L3_003.png"
+      }
+    ]
+  },
+  {
+    "unit": 9,
+    "index": 26,
+    "title": "Using Analytical Apps30 min",
+    "slug": "using-analytical-apps",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/using-analytical-apps",
+    "captures": [
+      {
+        "file": "u09-26-using-analytical-apps-fig1.png",
+        "alt": "Screenshot showing the Purchasing Analytics launchpad.",
+        "w": 1600,
+        "h": 780,
+        "src": "https://learning.sap.com/service/media/topic/e9acbe38-0ee6-444a-bcfa-80bb31a257ab/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U9_L1_002.png"
+      },
+      {
+        "file": "u09-26-using-analytical-apps-fig2.png",
+        "alt": "Sample KPI purchase order value. The bar chart is filtered by supplier. One bar is selected and further details are displayed.",
+        "w": 1600,
+        "h": 883,
+        "src": "https://learning.sap.com/service/media/topic/e9acbe38-0ee6-444a-bcfa-80bb31a257ab/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U9_L1_003.png"
+      },
+      {
+        "file": "u09-26-using-analytical-apps-fig3.png",
+        "alt": "Screenshot of sample KPI purchase order value. The following features are highlighted: Expand Header, Show Mini Tiles, Smart Filter, Facet Filter, Smart Chart.",
+        "w": 1600,
+        "h": 893,
+        "src": "https://learning.sap.com/service/media/topic/e9acbe38-0ee6-444a-bcfa-80bb31a257ab/S4500_26_en-US_media/S4500_26_en-US_images/S4500_U9_L1_003a.png"
+      }
+    ]
+  },
+  {
+    "unit": 9,
+    "index": 27,
+    "title": "Using the Procurement Overview App30 min",
+    "slug": "using-the-procurement-overview-app",
+    "url": "https://learning.sap.com/courses/business-processes-in-sap-s-4hana-sourcing-procurement/using-the-procurement-overview-app",
+    "captures": []
+  }
+]
